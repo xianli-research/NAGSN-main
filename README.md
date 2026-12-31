@@ -117,3 +117,17 @@ python scripts/adapt_correct.py \
 Additional training and evaluation options can be configured in
 `config/correct.yaml`, `config/match.yaml`, and `config/identify.yaml`, or
 overridden directly through Hydra command-line arguments.
+
+This repository provides the official implementation of NAGSN, described in our Pattern Recognition article 
+“Neighborhood-Aware Graph Siamese Network for star pattern recognition in wide-field cameras”.
+If you use NAGSN in your research, please cite:
+@article{li2026nagsn,
+  author  = {Li, Xian and Meng, Lan and Cheng, Cheng and Zhu, Yu and Sun, Jinqiu and Zhang, Yanning},
+  title   = {{Neighborhood-Aware Graph Siamese Network} for star pattern recognition in wide-field cameras},
+  journal = {Pattern Recognition},
+  year    = {2026},
+  month   = dec,
+  pages   = {115624},
+  doi     = {10.1016/j.patcog.2026.115624},
+  url     = {https://doi.org/10.1016/j.patcog.2026.115624}
+}
